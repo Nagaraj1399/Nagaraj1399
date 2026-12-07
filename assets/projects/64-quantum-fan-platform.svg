@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="162" viewBox="0 0 860 162">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a29bfe"/><stop offset="1" stop-color="#6c5ce7"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+ <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <clipPath id="c"><rect x="4" y="4" width="852" height="154" rx="16"/></clipPath>
+</defs>
+<style>
+ .wrap{opacity:0;transform:translateX(-40px);animation:in .7s cubic-bezier(.2,.8,.2,1) 0.18s forwards}
+ @keyframes in{to{opacity:1;transform:translateX(0)}}
+ .shine{animation:sweep 5s ease-in-out 1.18s infinite}
+ @keyframes sweep{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1160px)}}
+ .walk{animation:walk 9.0s linear 1.68s infinite}
+ @keyframes walk{0%{transform:translateX(0);opacity:0}4%{opacity:1}52%{transform:translateX(550px)}88%{transform:translateX(550px);opacity:1}95%,100%{transform:translateX(550px);opacity:0}}
+ .body{animation:step .35s ease-in-out infinite alternate}
+ @keyframes step{from{transform:translateY(0)}to{transform:translateY(-2.5px)}}
+ .leg1,.leg2,.arm2{transform-box:fill-box;transform-origin:50% 0}
+ .leg1{animation:l1 9.0s linear 1.68s infinite}
+ .leg2{animation:l2 9.0s linear 1.68s infinite}
+ .arm2{animation:a2 9.0s linear 1.68s infinite}
+ @keyframes l1{0%{transform:rotate(24deg)}4%{transform:rotate(-24deg)}8%{transform:rotate(24deg)}12%{transform:rotate(-24deg)}16%{transform:rotate(24deg)}20%{transform:rotate(-24deg)}24%{transform:rotate(24deg)}28%{transform:rotate(-24deg)}32%{transform:rotate(24deg)}36%{transform:rotate(-24deg)}40%{transform:rotate(24deg)}44%{transform:rotate(-24deg)}48%{transform:rotate(24deg)}53%,100%{transform:rotate(0deg)}}
+ @keyframes l2{0%{transform:rotate(-24deg)}4%{transform:rotate(24deg)}8%{transform:rotate(-24deg)}12%{transform:rotate(24deg)}16%{transform:rotate(-24deg)}20%{transform:rotate(24deg)}24%{transform:rotate(-24deg)}28%{transform:rotate(24deg)}32%{transform:rotate(-24deg)}36%{transform:rotate(24deg)}40%{transform:rotate(-24deg)}44%{transform:rotate(24deg)}48%{transform:rotate(-24deg)}53%,100%{transform:rotate(0deg)}}
+ @keyframes a2{0%{transform:rotate(30deg)}4%{transform:rotate(-30deg)}8%{transform:rotate(30deg)}12%{transform:rotate(-30deg)}16%{transform:rotate(30deg)}20%{transform:rotate(-30deg)}24%{transform:rotate(30deg)}28%{transform:rotate(-30deg)}32%{transform:rotate(30deg)}36%{transform:rotate(-30deg)}40%{transform:rotate(30deg)}44%{transform:rotate(-30deg)}48%{transform:rotate(30deg)}53%,100%{transform:rotate(0deg)}}
+ .arm1{transform-box:fill-box;transform-origin:50% 0;animation:press 9.0s ease-in-out 1.68s infinite}
+ @keyframes press{0%,52%{transform:rotate(0)}58%,66%{transform:rotate(-125deg)}62%{transform:rotate(-140deg)}74%,100%{transform:rotate(0)}}
+ .btn{animation:btn 9.0s ease-in-out 1.68s infinite}
+ @keyframes btn{0%,59%{fill-opacity:.15}62%{fill-opacity:1}76%,100%{fill-opacity:.15}}
+ .ring{opacity:0;transform-box:fill-box;transform-origin:50% 50%;animation:ring 9.0s ease-out 1.68s infinite}
+ @keyframes ring{0%,61%{opacity:0;transform:scale(1)}62%{opacity:.9}74%,100%{opacity:0;transform:scale(1.3)}}
+ .say{opacity:0;animation:say 9.0s ease-in-out 1.68s infinite}
+ @keyframes say{0%,64%{opacity:0}68%,84%{opacity:1}90%,100%{opacity:0}}
+ .eye{transform-box:fill-box;transform-origin:50% 50%;animation:blink 3.4s 0.18s infinite}
+ @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+ .ant{animation:glow 1s ease-in-out infinite alternate}
+ .core{animation:glow 1.3s ease-in-out infinite alternate}
+ @keyframes glow{from{opacity:.35}to{opacity:1}}
+ .scan{animation:scan 1.6s ease-in-out infinite alternate}
+ @keyframes scan{from{transform:translateX(0)}to{transform:translateX(16px)}}
+ .logo{transform-box:fill-box;transform-origin:50% 50%;animation:logo 4s ease-in-out 0.78s infinite}
+ @keyframes logo{0%,100%{transform:rotate(0) scale(1)}10%{transform:rotate(-8deg) scale(1.06)}20%{transform:rotate(6deg) scale(1.06)}30%{transform:rotate(0) scale(1)}}
+ .ini{font:800 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#fff}
+ .t{font:700 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#f0f6fc}
+ .n{font:800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:url(#g)}
+ .d{font:400 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#9da7b3}
+ .l{font:600 11.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#c9d1d9}
+ .bt{font:800 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#ffffff}
+ .sy{font:700 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#0d1117}
+</style>
+<g class="wrap">
+ <rect x="4" y="4" width="852" height="154" rx="16" fill="url(#bg)" stroke="url(#g)" stroke-opacity=".6" stroke-width="1.5"/>
+ <g clip-path="url(#c)">
+  <rect class="shine" x="0" y="0" width="220" height="162" fill="url(#sh)"/>
+  <rect x="4" y="4" width="6" height="154" fill="url(#g)"/>
+  <line x1="24" y1="148" x2="836" y2="148" stroke="#30363d" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+ </g>
+ <g class="logo"><rect x="24" y="18" width="60" height="60" rx="18" fill="url(#g)"/>
+  <rect x="24" y="18" width="60" height="60" rx="18" fill="url(#sh)"/>
+  <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7.5l3.5 2.5-1.3 4h-4.4L8.5 10z M12 3v4.5 M15.5 10l4.8-1.5 M14.2 14l2.8 4 M9.8 14 7 18 M8.5 10 3.7 8.5" transform="translate(36,26) scale(1.5)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="58" y="64" width="32" height="20" rx="10" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/>
+  <text x="74" y="78" text-anchor="middle" class="ini">QF</text></g>
+ <text x="106" y="42" class="t"><tspan class="n">#64</tspan>  Quantum Fan Platform</text>
+ <text x="106" y="66" class="d">Quantum fan platform</text>
+ <rect x="684" y="16" width="120" height="24" rx="12" fill="#21262d" stroke="#30363d"/>
+ <circle cx="699" cy="28" r="5" fill="#3178c6"/>
+ <text x="710" y="32" class="l">TypeScript</text>
+ <rect class="ring" x="690" y="94" width="140" height="34" rx="17.0" fill="none" stroke="url(#g)" stroke-width="3"/>
+ <rect class="btn" x="690" y="94" width="140" height="34" rx="17.0" fill="url(#g)" stroke="url(#g)" stroke-width="1.5"/>
+ <text x="760.0" y="116" text-anchor="middle" class="bt">Open project &#8599;</text>
+ <g class="walk"><g transform="translate(116,150)"><g class="body">
+   <g class="leg1"><rect x="-9" y="-14" width="7" height="15" rx="3.5" fill="url(#g)"/></g>
+   <g class="leg2"><rect x="2" y="-14" width="7" height="15" rx="3.5" fill="url(#g)"/></g>
+   <g class="arm2"><rect x="-19" y="-31" width="6" height="16" rx="3" fill="url(#g)"/></g>
+   <rect x="-13" y="-33" width="26" height="21" rx="7" fill="url(#g)"/>
+   <circle class="core" cx="0" cy="-23" r="3.5" fill="#0d1117"/>
+   <line x1="0" y1="-62" x2="0" y2="-69" stroke="url(#g)" stroke-width="2.5"/>
+   <circle class="ant" cx="0" cy="-71" r="3.5" fill="#6c5ce7"/>
+   <rect x="-16" y="-62" width="32" height="27" rx="4" fill="url(#g)"/>
+   <rect x="-13" y="-59" width="26" height="21" rx="3" fill="#fff" fill-opacity=".2"/>
+   <rect x="-11" y="-49" width="22" height="7" rx="3.5" fill="#0d1117"/><rect class="scan" x="-11" y="-49" width="6" height="7" rx="3" fill="#fff"/>
+   <rect x="-6" y="-41" width="12" height="3" rx="1.5" fill="#0d1117"/>
+   <g class="arm1"><rect x="13" y="-31" width="6" height="16" rx="3" fill="url(#g)"/></g>
+   <g class="say"><rect x="-74" y="-94" width="64" height="20" rx="10" fill="#fff"/><text x="-42" y="-80" text-anchor="middle" class="sy">Let's go!</text></g>
+ </g></g></g>
+</g>
+</svg>
