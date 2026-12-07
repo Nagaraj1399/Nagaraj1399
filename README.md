@@ -15,6 +15,10 @@
   <a href="https://github.com/Nagaraj1399"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=I+build+agentic+AI+apps+that+solve+real+problems;Voice+agents+%E2%80%A2+GovTech+%E2%80%A2+FinTech+%E2%80%A2+EdTech;Gemini+%E2%80%A2+Google+Cloud+%E2%80%A2+TypeScript+%E2%80%A2+Python;69+projects+shipped+and+counting+%F0%9F%9A%80" alt="Typing SVG"/></a>
 </p>
 
+<p align="center">
+  <a href="https://nagaraj1399.github.io"><img src="./assets/carousel.svg" width="100%" alt="Robot guide walking beside a rotating carousel of Nagarajan's projects"/></a>
+</p>
+
 ## 🧑‍💻 About me
 
 - 🤖 I build **agentic AI products** — real-time voice agents, compliance copilots, fraud intelligence and civic platforms
