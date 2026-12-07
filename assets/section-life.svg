@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="86" viewBox="0 0 860 86">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<style>
+ .a{opacity:0;animation:f .8s ease-out forwards}
+ @keyframes f{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+ .u{stroke-dasharray:860;stroke-dashoffset:860;animation:draw 1.4s ease-out .3s forwards}
+ @keyframes draw{to{stroke-dashoffset:0}}
+ .dot{animation:blink 1.2s steps(2) infinite}
+ @keyframes blink{50%{opacity:0}}
+ .h{font:800 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:url(#g)}
+ .s{font:400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#9da7b3}
+ .c{font:700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#0d1117}
+</style>
+<g class="a">
+ <text x="8" y="38" class="h">Education &amp; Everyday Life</text>
+ <text x="8" y="64" class="s">Learning partners, events and daily-life helpers</text>
+ <rect x="742" y="16" width="110" height="28" rx="14" fill="url(#g)"/>
+ <text x="797" y="35" text-anchor="middle" class="c">7 projects</text>
+</g>
+<line x1="8" y1="80" x2="852" y2="80" stroke="url(#g)" stroke-width="3" stroke-linecap="round" class="u"/>
+</svg>

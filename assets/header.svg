@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0b1020"><animate attributeName="stop-color" values="#0b1020;#1a0b2e;#06202a;#0b1020" dur="12s" repeatCount="indefinite"/></stop>
+  <stop offset="1" stop-color="#1a0b2e"><animate attributeName="stop-color" values="#1a0b2e;#06202a;#0b1020;#1a0b2e" dur="12s" repeatCount="indefinite"/></stop>
+ </linearGradient>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+ </linearGradient>
+ <radialGradient id="o1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".55"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+ <radialGradient id="o2"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+ <clipPath id="r"><rect width="1000" height="300" rx="22"/></clipPath>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+</defs>
+<style>
+ .hbot{animation:hover 3.2s ease-in-out infinite}
+ @keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+ .heye{transform-box:fill-box;transform-origin:50% 50%;animation:blink 4s infinite}
+ @keyframes blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+ .hant{animation:glow 1s ease-in-out infinite alternate}
+ @keyframes glow{from{opacity:.3;r:6px}to{opacity:1;r:10px}}
+ .core{animation:glow 1.4s ease-in-out infinite alternate}
+ .bar1{transform-box:fill-box;transform-origin:0 50%;animation:load 2.2s ease-in-out infinite}
+ @keyframes load{0%{transform:scaleX(.1)}100%{transform:scaleX(1)}}
+ .rarm{transform-box:fill-box;transform-origin:50% 100%;animation:wave 1.6s ease-in-out infinite}
+ @keyframes wave{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(22deg)}}
+ .larm{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.2s ease-in-out infinite}
+ @keyframes sway{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-6deg)}}
+ .bubble{opacity:0;animation:pop 6s ease-in-out 2.5s infinite}
+ @keyframes pop{0%{opacity:0;transform:translateY(8px)}8%,70%{opacity:1;transform:none}80%,100%{opacity:0}}
+ .bt{font:700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e6edf3}
+ .name{font:900 62px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:url(#g);letter-spacing:1px;opacity:0;animation:up 1s cubic-bezier(.2,.8,.2,1) .2s forwards}
+ .hi{font:600 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#c9d1d9;opacity:0;animation:up .8s ease-out forwards}
+ @keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+ .role{font:700 24px 'Consolas','Courier New',monospace;fill:#22d3ee;opacity:0}
+ .r1{animation:cyc 12s 1.2s infinite} .r2{animation:cyc 12s 5.2s infinite} .r3{animation:cyc 12s 9.2s infinite}
+ @keyframes cyc{0%{opacity:0;transform:translateX(-12px)}3%,30%{opacity:1;transform:none}33%,100%{opacity:0;transform:translateX(12px)}}
+ .cur{animation:bl 1s steps(2) infinite} @keyframes bl{50%{opacity:0}}
+ .chip{opacity:0;animation:up .7s ease-out forwards}
+ .ct{font:700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e6edf3}
+ .f1{animation:fl 9s ease-in-out infinite} .f2{animation:fl 11s ease-in-out infinite reverse}
+ @keyframes fl{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,-25px)}}
+ .p{animation:tw 3s ease-in-out infinite} @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+</style>
+<g clip-path="url(#r)">
+ <rect width="1000" height="300" fill="url(#bg)"/>
+ <rect width="1000" height="300" fill="url(#grid)"/>
+ <circle class="f1" cx="820" cy="60" r="190" fill="url(#o1)"/>
+ <circle class="f2" cx="120" cy="280" r="170" fill="url(#o2)"/>
+ <circle class="p" style="animation-delay:0.00s" cx="0" cy="0" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:0.37s" cx="137" cy="71" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:0.74s" cx="274" cy="142" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:1.11s" cx="411" cy="213" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:1.48s" cx="548" cy="284" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:1.85s" cx="685" cy="55" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:2.22s" cx="822" cy="126" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:2.59s" cx="959" cy="197" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:2.96s" cx="96" cy="268" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:0.33s" cx="233" cy="39" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:0.70s" cx="370" cy="110" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:1.07s" cx="507" cy="181" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:1.44s" cx="644" cy="252" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:1.81s" cx="781" cy="23" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:2.18s" cx="918" cy="94" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:2.55s" cx="55" cy="165" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:2.92s" cx="192" cy="236" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:0.29s" cx="329" cy="7" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:0.66s" cx="466" cy="78" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:1.03s" cx="603" cy="149" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:1.40s" cx="740" cy="220" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:1.77s" cx="877" cy="291" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:2.14s" cx="14" cy="62" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:2.51s" cx="151" cy="133" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:2.88s" cx="288" cy="204" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:0.25s" cx="425" cy="275" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:0.62s" cx="562" cy="46" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:0.99s" cx="699" cy="117" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:1.36s" cx="836" cy="188" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:1.73s" cx="973" cy="259" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:2.10s" cx="110" cy="30" r="1.0" fill="#ffffff"/><circle class="p" style="animation-delay:2.47s" cx="247" cy="101" r="1.7" fill="#ffffff"/><circle class="p" style="animation-delay:2.84s" cx="384" cy="172" r="2.4" fill="#ffffff"/><circle class="p" style="animation-delay:0.21s" cx="521" cy="243" r="1.0" fill="#ffffff"/>
+</g>
+
+<g transform="translate(800,40)">
+ <g class="hbot">
+  <ellipse cx="80" cy="232" rx="58" ry="8" fill="#000" opacity=".35" class="shadow"/>
+  <line x1="80" y1="14" x2="80" y2="-6" stroke="url(#g)" stroke-width="5"/>
+  <circle class="hant" cx="80" cy="-10" r="9" fill="#22d3ee"/>
+  <rect x="26" y="14" width="108" height="86" rx="26" fill="url(#g)"/>
+  <rect x="36" y="24" width="88" height="66" rx="18" fill="#0b1020"/>
+  <g class="heye"><rect x="50" y="42" width="20" height="22" rx="10" fill="#22d3ee"/><rect x="90" y="42" width="20" height="22" rx="10" fill="#22d3ee"/></g>
+  <path d="M60 74 Q80 86 100 74" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+  <rect x="14" y="46" width="12" height="26" rx="5" fill="url(#g)"/><rect x="134" y="46" width="12" height="26" rx="5" fill="url(#g)"/>
+  <rect x="68" y="100" width="24" height="10" fill="#334155"/>
+  <rect x="36" y="108" width="88" height="84" rx="20" fill="url(#g)"/>
+  <rect x="50" y="122" width="60" height="44" rx="10" fill="#0b1020"/>
+  <circle class="core" cx="80" cy="144" r="11" fill="#a78bfa"/>
+  <rect class="bar1" x="56" y="170" width="48" height="5" rx="2.5" fill="#34d399"/>
+  <g class="larm"><rect x="12" y="116" width="22" height="58" rx="11" fill="url(#g)"/></g>
+  <g class="rarm"><rect x="126" y="70" width="22" height="58" rx="11" fill="url(#g)"/><circle cx="137" cy="66" r="13" fill="url(#g)"/></g>
+  <rect x="50" y="192" width="20" height="30" rx="8" fill="url(#g)"/><rect x="90" y="192" width="20" height="30" rx="8" fill="url(#g)"/>
+ </g>
+ <g class="bubble"><rect x="-150" y="0" width="150" height="40" rx="14" fill="#ffffff" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".7"/>
+  <text x="-75" y="25" text-anchor="middle" class="bt">Hello, I build AI 🤖</text></g>
+</g>
+<text x="60" y="78" class="hi">Hi there 👋 I'm</text>
+<text x="56" y="148" class="name">Nagarajan R</text>
+<g transform="translate(60,196)">
+ <text class="role r1">&gt; AI Engineer · building agentic apps</text>
+ <text class="role r2">&gt; Cloud Engineer · Google Cloud ACE</text>
+ <text class="role r3">&gt; Full-stack developer · hackathon builder</text>
+</g>
+
+<g class="chip" style="animation-delay:1.4s"><rect x="60" y="232" width="150" height="36" rx="18" fill="#ffffff" fill-opacity=".07" stroke="#a78bfa" stroke-opacity=".6"/><text x="135" y="255" text-anchor="middle" class="ct">🚀 69 Projects</text></g>
+<g class="chip" style="animation-delay:1.7s"><rect x="222" y="232" width="200" height="36" rx="18" fill="#ffffff" fill-opacity=".07" stroke="#22d3ee" stroke-opacity=".6"/><text x="322" y="255" text-anchor="middle" class="ct">☁️ Google Cloud ACE</text></g>
+<g class="chip" style="animation-delay:2.0s"><rect x="434" y="232" width="190" height="36" rx="18" fill="#ffffff" fill-opacity=".07" stroke="#34d399" stroke-opacity=".6"/><text x="529" y="255" text-anchor="middle" class="ct">🏆 Hackathon Builder</text></g>
+<g class="chip" style="animation-delay:2.3s"><rect x="636" y="232" width="170" height="36" rx="18" fill="#ffffff" fill-opacity=".07" stroke="#f472b6" stroke-opacity=".6"/><text x="721" y="255" text-anchor="middle" class="ct">📍 Madurai, India</text></g>
+</svg>
