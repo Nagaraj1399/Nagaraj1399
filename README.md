@@ -1,11 +1,9 @@
 <!-- Profile README for github.com/Nagaraj1399 -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Nagarajan R - AI Engineer, Cloud Engineer, Full-stack developer"/>
+  <img src="./assets/header.svg" width="100%" alt="Nagarajan R - hackathon projects"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nagarajan-r-434751200"><img src="https://img.shields.io/badge/LinkedIn-Nagarajan%20R-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:nagarajanr1399@gmail.com"><img src="https://img.shields.io/badge/Email-nagarajanr1399-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://nagaraj1399.github.io"><img src="https://img.shields.io/badge/%F0%9F%A4%96%20Live%20Portfolio-nagaraj1399.github.io-ff6b6b?style=for-the-badge" alt="Live portfolio"/></a>
   <a href="https://devpost.com/nagarajan1320"><img src="https://img.shields.io/badge/Devpost-nagarajan1320-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"/></a>
   <img src="https://komarev.com/ghpvc/?username=Nagaraj1399&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -19,12 +17,11 @@
   <a href="https://nagaraj1399.github.io"><img src="./assets/carousel.svg" width="100%" alt="Robot guide walking beside a rotating carousel of Nagarajan's projects"/></a>
 </p>
 
-## 🧑‍💻 About me
+## 🏆 Hackathon builder
 
-- 🤖 I build **agentic AI products** — real-time voice agents, compliance copilots, fraud intelligence and civic platforms
-- ☁️ **Google Cloud Certified Associate Cloud Engineer**, shipping on Cloud Run, Gemini and Vertex AI
-- 🏆 Regular **hackathon builder** — every card below is a working prototype
-- 📫 Reach me at **nagarajanr1399@gmail.com**
+- 🤖 I build **agentic AI prototypes** at hackathons — voice agents, compliance copilots, fraud intelligence and civic platforms
+- 🚀 **69 projects** shipped — every one is listed below
+- 🌐 Explore them on the **[live portfolio](https://nagaraj1399.github.io)** or on **[Devpost](https://devpost.com/nagarajan1320)**
 
 ## 🛠️ Tech stack
 
