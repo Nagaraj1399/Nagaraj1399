@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://nagaraj1399.github.io"><img src="https://img.shields.io/badge/%F0%9F%A4%96%20Live%20Portfolio-nagaraj1399.github.io-ff6b6b?style=for-the-badge" alt="Live portfolio"/></a>
   <a href="https://devpost.com/nagarajan1320"><img src="https://img.shields.io/badge/Devpost-nagarajan1320-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"/></a>
+  <a href="mailto:nagarajanr1399@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%A9%20Contact-nagarajanr1399%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact: nagarajanr1399@gmail.com"/></a>
   <img src="https://komarev.com/ghpvc/?username=Nagaraj1399&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
