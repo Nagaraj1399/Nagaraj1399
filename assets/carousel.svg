@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#14082e"><animate attributeName="stop-color" values="#14082e;#062a2e;#2e0b1f;#14082e" dur="14s" repeatCount="indefinite"/></stop>
+  <stop offset="1" stop-color="#2e0b1f"><animate attributeName="stop-color" values="#2e0b1f;#14082e;#062a2e;#2e0b1f" dur="14s" repeatCount="indefinite"/></stop>
+ </linearGradient>
+ <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset=".5" stop-color="#feca57"/><stop offset="1" stop-color="#48dbfb"/></linearGradient>
+ <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9ff3"/><stop offset=".5" stop-color="#feca57"/><stop offset="1" stop-color="#48dbfb"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#feca57" stop-opacity=".35"/><stop offset="1" stop-color="#feca57" stop-opacity="0"/></radialGradient>
+ <clipPath id="r"><rect width="1000" height="440" rx="24"/></clipPath>
+</defs>
+<style>
+ .bn{font:800 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#fff}
+ .ct{font:900 44px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:url(#tg)}
+ .cs{font:700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#c9d1d9}
+ .say{font:800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#0b1020;opacity:0}
+ @keyframes sayc{0%{opacity:0}2%,14.7%{opacity:1}16.7%,100%{opacity:0}}
+ .s0{animation:sayc 18.0s 0.0s infinite}.s1{animation:sayc 18.0s 3.0s infinite}.s2{animation:sayc 18.0s 6.0s infinite}.s3{animation:sayc 18.0s 9.0s infinite}.s4{animation:sayc 18.0s 12.0s infinite}.s5{animation:sayc 18.0s 15.0s infinite}
+ .walker{animation:stroll 9s ease-in-out infinite}
+ @keyframes stroll{0%,100%{transform:translate(150px,250px)}50%{transform:translate(215px,250px)}}
+ .sway{animation:bob .45s ease-in-out infinite alternate}
+ @keyframes bob{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-6px) rotate(2deg)}}
+ .leg,.arm{transform-box:fill-box;transform-origin:50% 0}
+ .l1,.a2{animation:sw .45s ease-in-out infinite alternate}
+ .l2{animation:sw .45s ease-in-out infinite alternate-reverse}
+ @keyframes sw{from{transform:rotate(22deg)}to{transform:rotate(-22deg)}}
+ .a1{animation:point 6s ease-in-out infinite}
+ @keyframes point{0%,20%{transform:rotate(20deg)}30%,70%{transform:rotate(-115deg)}80%,100%{transform:rotate(20deg)}}
+ .head{transform-box:fill-box;transform-origin:50% 100%;animation:nod 3s ease-in-out infinite}
+ @keyframes nod{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
+ .eye{transform-box:fill-box;transform-origin:50% 50%;animation:blink 4s infinite}
+ @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+ .core{animation:gl 1s ease-in-out infinite alternate}
+ @keyframes gl{from{opacity:.4}to{opacity:1}}
+ .bub{animation:bb 3s ease-in-out infinite}
+ @keyframes bb{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+ .ring{animation:spin 30s linear infinite;transform-origin:640px 215px}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ .track{stroke-dasharray:6 14;animation:tr 1s linear infinite}
+ @keyframes tr{to{stroke-dashoffset:-20}}
+ .tw{animation:tw 3s ease-in-out infinite}
+ @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+ .cta{animation:pulse 1.6s ease-in-out infinite}
+ @keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+</style>
+<g clip-path="url(#r)">
+ <rect width="1000" height="440" fill="url(#bg)"/>
+ <circle class="tw" style="animation-delay:0.00s" cx="0" cy="0" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:0.41s" cx="157" cy="83" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:0.82s" cx="314" cy="166" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:1.23s" cx="471" cy="249" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:1.64s" cx="628" cy="332" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:2.05s" cx="785" cy="415" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:2.46s" cx="942" cy="58" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:2.87s" cx="99" cy="141" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:0.28s" cx="256" cy="224" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:0.69s" cx="413" cy="307" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:1.10s" cx="570" cy="390" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:1.51s" cx="727" cy="33" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:1.92s" cx="884" cy="116" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:2.33s" cx="41" cy="199" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:2.74s" cx="198" cy="282" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:0.15s" cx="355" cy="365" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:0.56s" cx="512" cy="8" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:0.97s" cx="669" cy="91" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:1.38s" cx="826" cy="174" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:1.79s" cx="983" cy="257" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:2.20s" cx="140" cy="340" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:2.61s" cx="297" cy="423" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:0.02s" cx="454" cy="66" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:0.43s" cx="611" cy="149" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:0.84s" cx="768" cy="232" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:1.25s" cx="925" cy="315" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:1.66s" cx="82" cy="398" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:2.07s" cx="239" cy="41" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:2.48s" cx="396" cy="124" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:2.89s" cx="553" cy="207" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:0.30s" cx="710" cy="290" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:0.71s" cx="867" cy="373" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:1.12s" cx="24" cy="16" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:1.53s" cx="181" cy="99" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:1.94s" cx="338" cy="182" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:2.35s" cx="495" cy="265" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:2.76s" cx="652" cy="348" r="1.0" fill="#fff"/><circle class="tw" style="animation-delay:0.17s" cx="809" cy="431" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:0.58s" cx="966" cy="74" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:0.99s" cx="123" cy="157" r="1.0" fill="#fff"/>
+ <circle cx="640" cy="215" r="230" fill="url(#glow)"/>
+ <ellipse cx="640" cy="215" rx="300" ry="120" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2" stroke-dasharray="4 10"/>
+ <ellipse class="ring" cx="640" cy="215" rx="240" ry="90" fill="none" stroke="url(#rg)" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 18"/>
+ <text x="640" y="191" text-anchor="middle" class="ct">69 Projects</text>
+ <text x="640" y="217" text-anchor="middle" class="cs">Agentic AI · Voice · GovTech · FinTech · EdTech</text>
+ <g class="cta"><rect x="520" y="229" width="240" height="34" rx="17" fill="#ffffff" fill-opacity=".1" stroke="url(#rg)"/>
+ <text x="640" y="251" text-anchor="middle" class="cs" style="fill:#fff">Tap to explore the live portfolio</text></g>
+ <g>
+  <animateMotion dur="24.0s" begin="-0.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-0.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-0.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#feca57"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b0)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b0)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">ScamShield AI</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-2.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-2.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-2.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ff3"/><stop offset="1" stop-color="#f368e0"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b1)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z M5.5 11a6.5 6.5 0 0 0 13 0 M12 17.5V21 M8.5 21h7" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b1)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">Shiftdesk AI</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-4.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-4.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-4.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d2d3"/><stop offset="1" stop-color="#01a3a4"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b2)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b2)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">BharathPulse</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-6.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-6.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-6.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdcb6e"/><stop offset="1" stop-color="#e17055"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b3)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M2 9.5 12 5l10 4.5-10 4.5z M6 11.5v4.5c2 2 10 2 12 0v-4.5 M22 9.5v5" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b3)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">Shiksha</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-8.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-8.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-8.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#74b9ff"/><stop offset="1" stop-color="#0984e3"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b4)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M5 19C5 10 10 4.5 20 4c.4 9.5-5 15-12.5 15 M5 19c3-4 6-6.5 10-8.5" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b4)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">EcoPulse</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-10.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-10.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-10.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8a5c2"/><stop offset="1" stop-color="#f78fb3"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b5)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M9 8h6 M9 11h6 M11 8c3 0 3 3 0 3H9l5 5" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b5)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">ResolvAI</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-12.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-12.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-12.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffa502"/><stop offset="1" stop-color="#ff6348"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b6)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M3 6h18v13H3z M3 10h18 M7 6l2 4 M12 6l2 4 M17 6l2 4 M10 13.5v3.5l3.5-1.75z" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b6)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">CascadeDirector</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-14.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-14.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-14.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#48dbfb"/><stop offset="1" stop-color="#0abde3"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b7)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.5 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b7)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">HaanJi</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-16.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-16.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-16.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#feca57"/><stop offset="1" stop-color="#ff9f43"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b8)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7.5l3.5 2.5-1.3 4h-4.4L8.5 10z M12 3v4.5 M15.5 10l4.8-1.5 M14.2 14l2.8 4 M9.8 14 7 18 M8.5 10 3.7 8.5" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b8)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">Stadium Cmd</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-18.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-18.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-18.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b9" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7675"/><stop offset="1" stop-color="#d63031"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b9)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 15.5h6 M9 9h2" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b9)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">Regulatrace</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-20.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-20.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-20.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b10" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#55efc4"/><stop offset="1" stop-color="#00b894"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b10)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M6 6a2 2 0 1 0 0 .01z M18 6a2 2 0 1 0 0 .01z M12 18a2 2 0 1 0 0 .01z M6 8l5 8.5 M18 8l-5 8.5 M8 6h8" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b10)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">TigerGraph</text>
+  </g>
+ </g><g>
+  <animateMotion dur="24.0s" begin="-22.00s" repeatCount="indefinite" path="M640,335 a300,120 0 1,1 0.1,0 z"/>
+  <g>
+   <animateTransform attributeName="transform" type="scale" values="1.15;0.62;1.15" keyTimes="0;0.5;1" dur="24.0s" begin="-22.00s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="1;0.42;1" keyTimes="0;0.5;1" dur="24.0s" begin="-22.00s" repeatCount="indefinite"/>
+   <defs><linearGradient id="b11" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffeaa7"/><stop offset="1" stop-color="#fab1a0"/></linearGradient></defs>
+   <rect x="-34" y="-46" width="68" height="68" rx="20" fill="url(#b11)"/>
+   <rect x="-34" y="-46" width="68" height="34" rx="20" fill="#fff" fill-opacity=".14"/>
+   <path d="M8.5 7 3.5 12l5 5 M15.5 7l5 5-5 5 M13.5 4.5l-3 15" transform="translate(-18,-30) scale(1.5)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="-52" y="28" width="104" height="22" rx="11" fill="#0b1020" fill-opacity=".85" stroke="url(#b11)"/>
+   <text x="0" y="43" text-anchor="middle" class="bn">Coding Factory</text>
+  </g>
+ </g>
+ <line class="track" x1="40" y1="374" x2="380" y2="374" stroke="#ffffff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+ <g class="walker">
+  <g class="sway">
+   <ellipse cx="0" cy="112" rx="46" ry="8" fill="#000" opacity=".4"/>
+   <g class="leg l1"><rect x="-22" y="52" width="16" height="58" rx="8" fill="url(#rg)"/><rect x="-26" y="102" width="24" height="10" rx="5" fill="#334155"/></g>
+   <g class="leg l2"><rect x="6" y="52" width="16" height="58" rx="8" fill="url(#rg)"/><rect x="2" y="102" width="24" height="10" rx="5" fill="#334155"/></g>
+   <g class="body">
+    <g class="arm a2"><rect x="-44" y="-18" width="14" height="52" rx="7" fill="url(#rg)"/><circle cx="-37" cy="38" r="8" fill="url(#rg)"/></g>
+    <rect x="-30" y="-24" width="60" height="80" rx="20" fill="url(#rg)"/>
+    <rect x="-20" y="-12" width="40" height="34" rx="10" fill="#0b1020"/>
+    <circle class="core" cx="0" cy="5" r="8" fill="#feca57"/>
+    <rect x="-14" y="30" width="28" height="5" rx="2.5" fill="#0b1020" opacity=".5"/>
+    <rect x="-8" y="-34" width="16" height="12" fill="#334155"/>
+    <g class="head">
+     <line x1="0" y1="-98" x2="0" y2="-114" stroke="url(#rg)" stroke-width="4"/><circle class="core" cx="0" cy="-118" r="7" fill="#48dbfb"/>
+     <rect x="-38" y="-100" width="76" height="66" rx="22" fill="url(#rg)"/>
+     <rect x="-30" y="-92" width="60" height="48" rx="15" fill="#0b1020"/>
+     <g class="eye"><ellipse cx="-13" cy="-70" rx="7" ry="8" fill="#48dbfb"/><ellipse cx="13" cy="-70" rx="7" ry="8" fill="#48dbfb"/>
+      <circle cx="-11" cy="-72" r="2.6" fill="#fff"/><circle cx="15" cy="-72" r="2.6" fill="#fff"/></g>
+     <path d="M-12 -55 Q0 -47 12 -55" fill="none" stroke="#1dd1a1" stroke-width="3.5" stroke-linecap="round"/>
+     <rect x="-46" y="-78" width="10" height="20" rx="4" fill="url(#rg)"/><rect x="36" y="-78" width="10" height="20" rx="4" fill="url(#rg)"/>
+    </g>
+    <g class="arm a1"><rect x="30" y="-18" width="14" height="52" rx="7" fill="url(#rg)"/><circle cx="37" cy="38" r="8" fill="url(#rg)"/></g>
+   </g>
+  </g>
+ </g>
+ <g transform="translate(190,58)"><g class="bub">
+  <rect x="-150" y="-26" width="300" height="44" rx="22" fill="#fff"/>
+  <path d="M-10 18 L0 34 L10 18 z" fill="#fff"/>
+  <g transform="translate(0,3)"><text class="say s0" x="0" y="0" text-anchor="middle">Check out ScamShield AI!</text><text class="say s1" x="0" y="0" text-anchor="middle">Try the Shiftdesk voice agent!</text><text class="say s2" x="0" y="0" text-anchor="middle">Explore BharathPulse AI!</text><text class="say s3" x="0" y="0" text-anchor="middle">See Shiksha for classrooms!</text><text class="say s4" x="0" y="0" text-anchor="middle">Fraud graphs with TigerGraph!</text><text class="say s5" x="0" y="0" text-anchor="middle">69 projects inside - click!</text></g>
+ </g></g>
+</g>
+</svg>
